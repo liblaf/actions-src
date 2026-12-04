@@ -7,7 +7,19 @@ All notable changes to this project will be documented in this file.
 The format is based on [Conventional Changelog](https://github.com/conventional-changelog/conventional-changelog-config-spec/blob/master/versions/2.2.0/README.md),
 and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0.html).
 
-## [v3.0.15](https://github.com/liblaf/actions-src/releases/tag/v3.0.15) - 2026-11-21
+## [v3.0.16](https://github.com/liblaf/actions-src/releases/tag/v3.0.16) - 2026-12-04
+
+### ⚙️ Continuous Integrations
+
+- **(deps)** update astral-sh/setup-uv action to v10.4.1 (#365) - [ff6136e](https://github.com/liblaf/actions-src/commit/ff6136e03b46cb68583674a56b36d74f634a484d) by [@renovate[bot]](https://github.com/apps/renovate)
+- **(deps)** update astral-sh/setup-uv action to v10.4.2 (#367) - [b812528](https://github.com/liblaf/actions-src/commit/b81252846217bb0a0b4f1974dedac0a373ac9cc2) by [@renovate[bot]](https://github.com/apps/renovate)
+
+### ❤️ Contributors
+
+- [@renovate[bot]](https://github.com/apps/renovate)
+- [@liblaf-copier[bot]](https://github.com/apps/liblaf-copier)
+
+## [v3.0.15](https://github.com/liblaf/actions-src/releases/tag/v3.0.15) - 2026-11-22
 
 ### ⚙️ Continuous Integrations
 
@@ -17,6 +29,7 @@ and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0
 
 ### ❤️ Contributors
 
+- [@liblaf-release-please[bot]](https://github.com/apps/liblaf-release-please)
 - [@renovate[bot]](https://github.com/apps/renovate)
 - [@liblaf-copier[bot]](https://github.com/apps/liblaf-copier)
 
