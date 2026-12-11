@@ -7,7 +7,18 @@ All notable changes to this project will be documented in this file.
 The format is based on [Conventional Changelog](https://github.com/conventional-changelog/conventional-changelog-config-spec/blob/master/versions/2.2.0/README.md),
 and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0.html).
 
-## [v3.0.16](https://github.com/liblaf/actions-src/releases/tag/v3.0.16) - 2026-12-04
+## [v3.0.17](https://github.com/liblaf/actions-src/releases/tag/v3.0.17) - 2026-12-11
+
+### 🐛 Bug Fixes
+
+- **(deps)** update dependency @octokit/openapi-types to v30 (#371) - [d9fde3c](https://github.com/liblaf/actions-src/commit/d9fde3cd80122faad458885468fe7676d143cd9f) by [@renovate[bot]](https://github.com/apps/renovate)
+
+### ❤️ Contributors
+
+- [@renovate[bot]](https://github.com/apps/renovate)
+- [@liblaf-copier[bot]](https://github.com/apps/liblaf-copier)
+
+## [v3.0.16](https://github.com/liblaf/actions-src/releases/tag/v3.0.16) - 2026-12-06
 
 ### ⚙️ Continuous Integrations
 
@@ -16,6 +27,7 @@ and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0
 
 ### ❤️ Contributors
 
+- [@liblaf-release-please[bot]](https://github.com/apps/liblaf-release-please)
 - [@renovate[bot]](https://github.com/apps/renovate)
 - [@liblaf-copier[bot]](https://github.com/apps/liblaf-copier)
 
